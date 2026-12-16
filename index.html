@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С Новым годом!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <input type="checkbox" id="fw" class="hidden-checkbox">
+
+    <div class="snow" id="snow" aria-hidden="true"></div>
+    <div class="fireworks" id="fireworks" aria-hidden="true"></div>
+
+    <main class="card">
+        <span class="date">31 ДЕКАБРЯ</span>
+        <h1>С Новым годом!</h1>
+        <div class="year">2027</div>
+
+        <svg viewBox="0 0 300 335" role="img" aria-label="Нарядная ёлка со звездой, гирляндой и подарками">
+            <defs>
+                <radialGradient id="halo">
+                    <stop offset="0" stop-color="#fde047" stop-opacity=".9"/>
+                    <stop offset="1" stop-color="#fde047" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="fir" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#1f8a4c"/>
+                    <stop offset="1" stop-color="#0e4d2a"/>
+                </linearGradient>
+            </defs>
+
+            <g class="sway">
+                <rect x="138" y="248" width="24" height="26" rx="3" fill="#6b3f1d"/>
+                <polygon points="150,118 35,250 265,250" fill="url(#fir)"/>
+                <polygon points="150,76 55,186 245,186" fill="url(#fir)"/>
+                <polygon points="150,38 70,122 230,122" fill="url(#fir)"/>
+
+                <g id="garland"></g>
+                <g id="bulbs"></g>
+
+                <circle cx="150" cy="30" r="34" fill="url(#halo)" class="star"/>
+                <g class="rays" stroke="#fde047" stroke-width="2" stroke-linecap="round" opacity=".8">
+                    <line x1="150" y1="2" x2="150" y2="10"/>
+                    <line x1="150" y1="50" x2="150" y2="58"/>
+                    <line x1="122" y1="30" x2="130" y2="30"/>
+                    <line x1="170" y1="30" x2="178" y2="30"/>
+                    <line x1="130" y1="10" x2="136" y2="16"/>
+                    <line x1="164" y1="44" x2="170" y2="50"/>
+                    <line x1="170" y1="10" x2="164" y2="16"/>
+                    <line x1="136" y1="44" x2="130" y2="50"/>
+                </g>
+                <polygon class="star" points="150,10 156,23 170,24 159,33 163,47 150,39 137,47 141,33 130,24 144,23" fill="#facc15" stroke="#fff7c2" stroke-width="1.5" stroke-linejoin="round"/>
+            </g>
+
+            <ellipse cx="150" cy="328" rx="130" ry="7" fill="#000" opacity=".25"/>
+
+            <g class="gift">
+                <rect x="70" y="290" width="50" height="38" rx="3" fill="#dc2626"/>
+                <rect x="91" y="290" width="8" height="38" fill="#fde047"/>
+                <rect x="70" y="305" width="50" height="7" fill="#fde047"/>
+                <path d="M95 290 q-16-16-4-18 q10 2 4 18 q6-16 16-14 q8 4-16 14z" fill="#fde047"/>
+            </g>
+            <g class="gift g2">
+                <rect x="128" y="299" width="42" height="29" rx="3" fill="#2563eb"/>
+                <rect x="145" y="299" width="8" height="29" fill="#f9a8d4"/>
+                <rect x="128" y="311" width="42" height="6" fill="#f9a8d4"/>
+                <path d="M149 299 q-13-13-3-15 q8 2 3 15 q5-13 13-11 q6 3-13 11z" fill="#f9a8d4"/>
+            </g>
+            <g class="gift g3">
+                <rect x="180" y="286" width="46" height="42" rx="3" fill="#a78bfa"/>
+                <rect x="199" y="286" width="8" height="42" fill="#facc15"/>
+                <rect x="180" y="303" width="46" height="7" fill="#facc15"/>
+                <path d="M203 286 q-15-15-4-17 q9 2 4 17 q6-15 15-13 q7 4-15 13z" fill="#facc15"/>
+            </g>
+        </svg>
+
+        <p class="text">
+            Пусть новый год принесёт тепло, радость и исполнение самых заветных желаний. Волшебства и счастья в каждом дне!
+        </p>
+
+        <label for="fw" class="button">ЗАПУСТИТЬ САЛЮТ</label>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
